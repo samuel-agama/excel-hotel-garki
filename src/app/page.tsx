@@ -271,17 +271,20 @@ export default function Home() {
             id="heroParallaxFg"
             className="relative z-20 mx-auto flex h-[calc(100%-76px)] max-w-[1440px] flex-col justify-end px-5 pb-10 will-change-transform sm:px-8 sm:pb-12 lg:px-12 lg:pb-14"
           >
-<div className="max-w-4xl">
+<div className="max-w-3xl">
   <span className="inline-block text-[11px] font-bold uppercase tracking-[0.26em] text-pink-accent mb-3">
     GARKI &bull; ABUJA
   </span>
 
-  <h1 className="font-display text-5xl sm:text-7xl lg:text-[88px] font-extrabold uppercase tracking-[-0.03em] leading-[0.95] text-white">
-    <span className="hero-underline block">Excel Hotel</span>
-    <span className="block mt-2">Quiet Comfort in Garki.</span>
+  <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-[-0.03em] leading-none text-white whitespace-nowrap">
+    <span className="hero-underline">Excel Hotel</span>
   </h1>
 
-  <p className="mt-6 font-sans text-sm sm:text-base leading-relaxed text-white/75 max-w-2xl">
+  <p className="mt-3 font-sans text-lg sm:text-xl font-medium text-white/95">
+    Quiet Comfort in Garki.
+  </p>
+
+  <p className="mt-2 font-sans text-sm sm:text-base leading-relaxed text-white/75 max-w-md">
     Air-conditioned rooms, on-site dining, and easy central Abuja access.
   </p>
 </div>

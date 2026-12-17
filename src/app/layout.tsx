@@ -27,13 +27,17 @@ export const metadata: Metadata = {
     "Excel Hotel at Okemesi Crescent, by Old CBN, off Mohammed Buhari Way, Garki, Abuja. Air-conditioned rooms, on-site dining, and easy central Abuja access.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"
       className={`${syne.variable} ${cormorantGaramond.variable} ${plusJakartaSans.variable} h-full antialiased`}
     >
-      <body className="min-h-full">{children}</body>
+      <body className="min-h-full font-sans overflow-x-clip">{children}</body>
     </html>
   );
 }

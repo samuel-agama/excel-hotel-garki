@@ -271,19 +271,20 @@ export default function Home() {
             id="heroParallaxFg"
             className="relative z-20 mx-auto flex h-[calc(100%-76px)] max-w-[1440px] flex-col justify-end px-5 pb-10 will-change-transform sm:px-8 sm:pb-12 lg:px-12 lg:pb-14"
           >
-            <div className="max-w-2xl">
-              <span className="mb-3 inline-block text-[11px] font-bold uppercase tracking-[0.26em] text-pink-accent">
-                GARKI · ABUJA
-              </span>
-              <h1 className="text-[38px] font-normal leading-[1.06] tracking-[-0.02em] text-white sm:text-[54px] lg:text-[66px]">
-                <span className="hero-underline block">Excel Hotel</span>
-                <span className="mt-1 block">Quiet Comfort in Garki.</span>
-              </h1>
-              <p className="mt-4 max-w-md text-[15px] font-normal leading-relaxed text-white/90 sm:text-[17px]">
-                Air-conditioned rooms, on-site dining, and easy central Abuja
-                access.
-              </p>
-            </div>
+<div className="max-w-4xl">
+  <span className="inline-block text-[11px] font-bold uppercase tracking-[0.26em] text-pink-accent mb-3">
+    GARKI &bull; ABUJA
+  </span>
+
+  <h1 className="font-display text-5xl sm:text-7xl lg:text-[88px] font-extrabold uppercase tracking-[-0.03em] leading-[0.95] text-white">
+    <span className="hero-underline block">Excel Hotel</span>
+    <span className="block mt-2">Quiet Comfort in Garki.</span>
+  </h1>
+
+  <p className="mt-6 font-sans text-sm sm:text-base leading-relaxed text-white/75 max-w-2xl">
+    Air-conditioned rooms, on-site dining, and easy central Abuja access.
+  </p>
+</div>
           </div>
           <div className="absolute bottom-6 right-6 z-20 flex gap-2 sm:bottom-8 sm:right-12">
             {HOTEL_DATA.heroSlides.map((slide, index) => (
